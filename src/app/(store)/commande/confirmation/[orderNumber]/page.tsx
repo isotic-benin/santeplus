@@ -41,15 +41,11 @@ export default async function ConfirmationPage({
           <Check className="h-8 w-8" strokeWidth={2.5} />
         </span>
         <p className="eyebrow mt-6">Commande enregistrée</p>
-        <h1 className="display mt-3 text-4xl sm:text-6xl">
-          Merci {order.customer.fullName.split(" ")[0]} !
-        </h1>
+        <h1 className="display mt-3 text-4xl sm:text-6xl">Merci</h1>
         <p className="mt-4 text-base leading-relaxed text-ink-2">
           Votre commande{" "}
           <span className="font-semibold text-ink">{order.orderNumber}</span> a
-          bien été reçue. Nous vous contactons au{" "}
-          <span className="font-semibold text-ink">{order.customer.phone}</span>{" "}
-          pour confirmer la livraison.
+          bien été reçue. Nous vous recontacterons pour confirmer la livraison.
         </p>
         <span className={`badge mt-5 ${status.className}`}>{status.label}</span>
       </div>
